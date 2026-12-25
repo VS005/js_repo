@@ -10,4 +10,4 @@ accountEmail = "vs@vs.in"
 accountPassword = "121212121"
 accountCity = "Dehradun"
 
-console.table([accountEmail,accountPassword,accountCity])
+console.table([accountEmail,accountPassword,accountCity,accountState])
