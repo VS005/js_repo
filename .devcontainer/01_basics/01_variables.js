@@ -4,3 +4,9 @@ var accountPassword = "12345"
 accountCity = "Meerut"
 
 console.log(accountId)
+
+accountEmail = "vs@vs.in"
+accountPassword = "121212121"
+accountCity = "Dehradun"
+
+console.table([accountEmail,accountPassword,accountCity])
